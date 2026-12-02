@@ -2,5 +2,7 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+pyvenv.cfg
 .env
 .ipynb_checkpoints/
+pyvenv.cfg
